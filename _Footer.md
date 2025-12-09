@@ -1,5 +1,5 @@
 ---
-*Content maintained by [Your Name](mailto:you@example.com) | Last updated: 2025-12-10*
+*Content created by [Ahsan Kabir](mailto:ahsan.kabir@bubt.edu.bd) | Last updated: 2025-12-10*
 ---
 **Explore more:**
 - [Overview](Home)
