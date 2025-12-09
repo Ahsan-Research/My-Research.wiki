@@ -1,4 +1,3 @@
-# Key Trends in RLHF for 2026
 
 * Research indicates RLHF will evolve toward hybrid models combining human feedback with AI-generated signals, potentially reducing costs by up to 100x while maintaining alignment quality.
 * Emphasis on scalable oversight and ethical principles—such as robustness, interpretability, and controllability—will likely drive safer AI systems, though evidence on long-term effectiveness is still emerging.
