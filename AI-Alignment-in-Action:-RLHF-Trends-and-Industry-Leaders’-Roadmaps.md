@@ -1,4 +1,3 @@
-# AI Alignment in Action: RLHF Trends and Industry Leaders’ Roadmaps 
 
 ### Highlights
 
