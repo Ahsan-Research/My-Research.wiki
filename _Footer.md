@@ -3,7 +3,7 @@
 ---
 **Explore more:**
 - [Overview](Home)
-- [Industry-Specific Directions](AI Alignment in Action: RLHF Trends and Industry Leaders’ Roadmaps)
+- [Industry-Specific Directions](https://github.com/Ahsan-Research/My-Research/wiki/AI-Alignment-in-Action:-RLHF-Trends-and-Industry-Leaders%E2%80%99-Roadmaps)
 - [Projections 2026](Projections-2026)
 ---
 **Resources:** [Stanford AI Index 2025](https://hai.stanford.edu/assets/files/hai_ai_index_report_2025.pdf) | [OpenAI Research](https://openai.com/research/)
