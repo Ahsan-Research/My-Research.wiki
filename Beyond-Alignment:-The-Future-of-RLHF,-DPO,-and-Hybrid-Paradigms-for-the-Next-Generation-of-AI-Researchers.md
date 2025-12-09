@@ -1,4 +1,3 @@
-# Beyond Alignment: The Future of RLHF, DPO, and Hybrid Paradigms for the Next Generation of AI Researchers
 
 Artificial Intelligence is accelerating at unprecedented speed — yet the challenge of aligning AI systems with human values remains one of the most crucial frontiers in modern research. Over the past few years, **Reinforcement Learning from Human Feedback (RLHF)** and **Direct Preference Optimization (DPO)** have emerged as two foundational pillars shaping how large language models (LLMs) learn to behave in human-consistent ways.
 
