@@ -316,13 +316,25 @@ The core insight—that the signal required for robust alignment is already late
 
 ## A.1 Formal Definitions
 
-Define the failure manifold F_θ as the set of input perturbations or latent representations where the policy π_θ exhibits misaligned behavior (e.g., harmful output, contradiction, or deception).
+# Appendix A: Proofs
 
-Define the failure manifold F<sub>θ</sub> as the set of input perturbations or latent representations where the policy π<sub>θ</sub> exhibits misaligned behavior (e.g., harmful output, contradiction, or deception).
+Define the **failure manifold** `F_θ ⊆ Z` as the set of representations where the logit difference falls below a threshold `ε`.
+
+The **decision boundary width** `w(θ)` is defined as the minimum logit separation over `F_θ`.
+
+---
+
+## A.2 Full Proof of Theorem 1: Robust Margin Induction
+
+**Theorem 1 (Restated):**  
+Let `π_θ` be the policy optimized via MCPO, and let `F_θ ⊆ Z` be the failure manifold. Assume:
+
+1. Sufficient meta-cognitive depth (forecasting accuracy `a > 0.7`), and  
+2. L-Lipschitz continuity of representations.
+
+Then, the decision boundary width satisfies:
 
 
-
-Define the **decision boundary width** $w(\theta)$ as the minimum distance in logit space between preferred ($y_w$) and dispreferred ($y_l$) responses over $\mathcal{F}_\theta$.
 
 ---
 
